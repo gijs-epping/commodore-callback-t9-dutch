@@ -1,0 +1,16 @@
+# Build artifacts
+rpm/
+data/nl_NL.t9
+data/presage_nl_NL.db
+data/nl_frequency.txt
+data/opentaal_wordlist.txt
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
